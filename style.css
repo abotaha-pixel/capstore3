@@ -85,7 +85,7 @@ box-sizing: border-box;
   display: flex;
   justify-content: center;
   align-items: stretch;
-  flex-wrap: wrap;
+  flex-wrap: wrap;  /*علشان الخط يروح و ييجي */
   gap: 30px;
 }
 
@@ -100,7 +100,7 @@ box-sizing: border-box;
 .cap-card img {
   width: 100%;
   height: 220px;
-  object-fit: cover;
+  object-fit: cover;/* علشان الصوره تملي مكانها بس*/
   border-radius: 8px;
 }
 
